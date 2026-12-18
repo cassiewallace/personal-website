@@ -1,0 +1,59 @@
+---
+import SubpageLayout from '../layouts/SubpageLayout.astro';
+---
+
+<SubpageLayout
+  title="Professional iOS Work"
+  subtitle="I seek out work on technology that makes a difference in people’s lives, such as apps that offer meaningful rewards, expand access to nutrition care, or support early career development."
+  label="Portfolio"
+>
+  <section aria-labelledby="fetch-rewards">
+    <h2 id="fetch-rewards" class="app-title">
+      <img src="/images/app-icons/fetch-rewards.jpg" width="48" height="48" alt="" />
+      <a href="https://apps.apple.com/us/app/fetch-earn-rewards-every-day/id1182474649">Fetch Rewards</a>
+    </h2>
+    <ul>
+      <li>Develop native iOS features for the Fetch rewards app using Swift, SwiftUI, and UIKit, with work spanning customer onboarding, payments, and shared app components.</li>
+      <li>Modernize the iOS codebase as new platform versions roll out, build reusable UI with a shared design system, and add automated UI tests and product analytics for key user flows.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="fay">
+    <h2 id="fay" class="app-title">
+      <img src="/images/app-icons/fay.jpg" width="48" height="48" alt="" />
+      <a href="https://apps.apple.com/us/app/fay-nutrition-dietitians/id6711357628">Fay</a>
+    </h2>
+    <ul>
+      <li>Redesigned the app's core navigation and home experience using SwiftUI, moving to Apple's native tab bar (Liquid Glass) and rebuilding the home screen around upcoming appointments and goals.</li>
+      <li>Led implementation of a flow that reduced appointment cancellations by ~7%, offering alternatives like rescheduling or switching providers. Took project from 1-page brief to prototype using Claude Design, through development, launch, and tracking impact.</li>
+      <li>Implemented support chat integration, cutting median first response time from several days to near-immediate and time-to-close from over a day to a couple of hours.</li>
+      <li>Owned iOS design system and accessibility, implementing new components and tokens from scratch to improve consistency and make UI easier to generate with AI coding tools.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="handshake">
+    <h2 id="handshake" class="app-title">
+      <img src="/images/app-icons/handshake.jpg" width="48" height="48" alt="" />
+      <a href="https://apps.apple.com/us/app/handshake-jobs-new-careers/id1220620171">Handshake</a>
+    </h2>
+    <ul>
+      <li>Built and maintained user-facing features in the Handshake iOS app using SwiftUI and UIKit, including a swipeable home feed, event check-in flow, and a performance-optimized launch animation, supporting 1M monthly active users.</li>
+      <li>Developed a new B2B Employer iOS app from 0→1, implementing core architecture, GraphQL and REST API integrations, offline support (Realm), and analytics instrumentation (LaunchDarkly, Eppo), with an emphasis on shared components and maintainability.</li>
+      <li>Contributed to shared iOS architecture across a 14-engineer team, including CI/CD pipelines (Fastlane, BuildKite), dependency management (Swift Package Manager), and unit testing, emphasizing maintainable, testable code and MVVM+C patterns.</li>
+      <li>Built core design system components and used them to rebuild Messaging and User Profiles, ensuring components were robust enough for reuse across multiple features.</li>
+      <li>Owned accessibility improvements for the iOS app, ensuring support for VoiceOver, Dynamic Type, and other accessibility standards, improving usability across features.</li>
+    </ul>
+  </section>
+</SubpageLayout>
+
+<style>
+  .app-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .app-title img {
+    border-radius: 11px;
+  }
+</style>
